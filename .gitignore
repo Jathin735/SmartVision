@@ -1,0 +1,7 @@
+__pycache__
+retinaface.onnx
+arcface.onnx
+yolov8n.pt
+node_modules
+.env
+venv
